@@ -1,0 +1,6 @@
+[submodule "packages/koa-learning"]
+	path = packages/koa-learning
+	url = git@github.com:annabe1la/koa-learning.git
+[submodule "packages/compose"]
+	path = packages/compose
+	url = git@github.com:annabe1la/compose.git

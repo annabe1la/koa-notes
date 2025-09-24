@@ -1,0 +1,33 @@
+{
+  "name": "koa-notes-monorepo",
+  "version": "1.0.0",
+  "description": "Koa Notes Monorepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "dev:app": "tsx src/app.ts",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "clean": "turbo clean",
+    "start": "tsx src/app.ts",
+    "start:ts": "ts-node src/app.ts",
+    "build:app": "tsc",
+    "start:prod": "node dist/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "koa": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/koa": "^3.0.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "turbo": "^2.5.8",
+    "typescript": "^5.0.0"
+  }
+}
